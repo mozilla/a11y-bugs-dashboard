@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2026-12-20T06:10:58.740Z",
-  "lastSuccessfulIngest": "2026-12-20T06:10:58.740Z",
+  "generatedAt": "2026-12-21T06:17:22.860Z",
+  "lastSuccessfulIngest": "2026-12-21T06:17:22.860Z",
   "totalBugs": 5322,
-  "totalFetched": 9859,
-  "excludedCount": 2200,
+  "totalFetched": 9860,
+  "excludedCount": 2201,
   "excludedDetail": {
     "SeaMonkey": 498,
     "graveyard": 885,
     "MailNews Core": 48,
-    "Thunderbird": 653,
+    "Thunderbird": 654,
     "Calendar": 116
   },
   "componentCounts": {
-    "Core::Disability Access APIs": 10428,
+    "Core::Disability Access APIs": 10427,
     "Firefox::Disability Access": 1170
   },
   "restrictedCount": 14,
