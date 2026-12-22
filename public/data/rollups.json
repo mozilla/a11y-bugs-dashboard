@@ -12369,11 +12369,11 @@
           "fixed": 0
         },
         "S2": {
-          "filed": 8,
+          "filed": 9,
           "fixed": 1
         },
         "S3": {
-          "filed": 35,
+          "filed": 34,
           "fixed": 12
         },
         "S4": {
@@ -12397,8 +12397,8 @@
     },
     {
       "period": "2026-12",
-      "filed": 13,
-      "fixed": 30,
+      "filed": 15,
+      "fixed": 32,
       "webaimFiled": 0,
       "bySeverity": {
         "S1": {
@@ -12410,11 +12410,11 @@
           "fixed": 6
         },
         "S3": {
-          "filed": 6,
-          "fixed": 12
+          "filed": 7,
+          "fixed": 14
         },
         "S4": {
-          "filed": 1,
+          "filed": 2,
           "fixed": 1
         },
         "unknown": {
@@ -12423,7 +12423,7 @@
         }
       },
       "buckets": {
-        "fixed": 30,
+        "fixed": 32,
         "wontfix": 2,
         "incomplete": 0,
         "duplicate": 1,
@@ -13509,8 +13509,8 @@
     },
     {
       "period": "2026",
-      "filed": 796,
-      "fixed": 430,
+      "filed": 798,
+      "fixed": 432,
       "webaimFiled": 26,
       "bySeverity": {
         "S1": {
@@ -13518,15 +13518,15 @@
           "fixed": 0
         },
         "S2": {
-          "filed": 125,
+          "filed": 126,
           "fixed": 85
         },
         "S3": {
           "filed": 347,
-          "fixed": 175
+          "fixed": 177
         },
         "S4": {
-          "filed": 57,
+          "filed": 58,
           "fixed": 27
         },
         "unknown": {
@@ -13535,7 +13535,7 @@
         }
       },
       "buckets": {
-        "fixed": 430,
+        "fixed": 432,
         "wontfix": 31,
         "incomplete": 2,
         "duplicate": 74,
@@ -24328,11 +24328,11 @@
               "fixed": 0
             },
             "S2": {
-              "filed": 10,
+              "filed": 9,
               "fixed": 2
             },
             "S3": {
-              "filed": 4,
+              "filed": 5,
               "fixed": 3
             },
             "S4": {
@@ -24689,8 +24689,8 @@
         },
         {
           "period": "2026-12",
-          "filed": 41,
-          "fixed": 29,
+          "filed": 46,
+          "fixed": 32,
           "webaimFiled": 0,
           "bySeverity": {
             "S1": {
@@ -24699,23 +24699,23 @@
             },
             "S2": {
               "filed": 0,
-              "fixed": 0
+              "fixed": 1
             },
             "S3": {
-              "filed": 16,
-              "fixed": 12
+              "filed": 17,
+              "fixed": 14
             },
             "S4": {
-              "filed": 9,
+              "filed": 11,
               "fixed": 5
             },
             "unknown": {
-              "filed": 16,
+              "filed": 18,
               "fixed": 12
             }
           },
           "buckets": {
-            "fixed": 29,
+            "fixed": 32,
             "wontfix": 0,
             "incomplete": 3,
             "duplicate": 4,
@@ -25690,8 +25690,8 @@
         },
         {
           "period": "2026",
-          "filed": 549,
-          "fixed": 379,
+          "filed": 554,
+          "fixed": 382,
           "webaimFiled": 0,
           "bySeverity": {
             "S1": {
@@ -25699,24 +25699,24 @@
               "fixed": 0
             },
             "S2": {
-              "filed": 88,
-              "fixed": 71
+              "filed": 87,
+              "fixed": 72
             },
             "S3": {
-              "filed": 178,
-              "fixed": 118
+              "filed": 180,
+              "fixed": 120
             },
             "S4": {
-              "filed": 85,
+              "filed": 87,
               "fixed": 43
             },
             "unknown": {
-              "filed": 198,
+              "filed": 200,
               "fixed": 147
             }
           },
           "buckets": {
-            "fixed": 379,
+            "fixed": 382,
             "wontfix": 18,
             "incomplete": 47,
             "duplicate": 41,
@@ -25726,7 +25726,7 @@
           }
         }
       ],
-      "total": 10427
+      "total": 10432
     },
     {
       "key": "firefox-disability-access",
