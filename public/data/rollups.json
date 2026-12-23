@@ -12410,11 +12410,11 @@
           "fixed": 6
         },
         "S3": {
-          "filed": 7,
+          "filed": 8,
           "fixed": 14
         },
         "S4": {
-          "filed": 2,
+          "filed": 1,
           "fixed": 1
         },
         "unknown": {
@@ -12424,7 +12424,7 @@
       },
       "buckets": {
         "fixed": 32,
-        "wontfix": 2,
+        "wontfix": 3,
         "incomplete": 0,
         "duplicate": 1,
         "invalid": 7,
@@ -13522,11 +13522,11 @@
           "fixed": 85
         },
         "S3": {
-          "filed": 347,
+          "filed": 348,
           "fixed": 177
         },
         "S4": {
-          "filed": 58,
+          "filed": 57,
           "fixed": 27
         },
         "unknown": {
@@ -13536,7 +13536,7 @@
       },
       "buckets": {
         "fixed": 432,
-        "wontfix": 31,
+        "wontfix": 32,
         "incomplete": 2,
         "duplicate": 74,
         "invalid": 105,
@@ -24690,7 +24690,7 @@
         {
           "period": "2026-12",
           "filed": 46,
-          "fixed": 32,
+          "fixed": 34,
           "webaimFiled": 0,
           "bySeverity": {
             "S1": {
@@ -24699,11 +24699,11 @@
             },
             "S2": {
               "filed": 0,
-              "fixed": 1
+              "fixed": 2
             },
             "S3": {
               "filed": 17,
-              "fixed": 14
+              "fixed": 15
             },
             "S4": {
               "filed": 11,
@@ -24715,10 +24715,10 @@
             }
           },
           "buckets": {
-            "fixed": 32,
+            "fixed": 34,
             "wontfix": 0,
             "incomplete": 3,
-            "duplicate": 4,
+            "duplicate": 5,
             "invalid": 4,
             "other_closed": 0,
             "open": 0
@@ -25691,7 +25691,7 @@
         {
           "period": "2026",
           "filed": 554,
-          "fixed": 382,
+          "fixed": 384,
           "webaimFiled": 0,
           "bySeverity": {
             "S1": {
@@ -25700,11 +25700,11 @@
             },
             "S2": {
               "filed": 87,
-              "fixed": 72
+              "fixed": 73
             },
             "S3": {
               "filed": 180,
-              "fixed": 120
+              "fixed": 121
             },
             "S4": {
               "filed": 87,
@@ -25716,10 +25716,10 @@
             }
           },
           "buckets": {
-            "fixed": 382,
+            "fixed": 384,
             "wontfix": 18,
             "incomplete": 47,
-            "duplicate": 41,
+            "duplicate": 42,
             "invalid": 47,
             "other_closed": 0,
             "open": 0
