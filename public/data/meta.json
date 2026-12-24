@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-23T06:12:26.434Z",
-  "lastSuccessfulIngest": "2026-12-23T06:12:26.434Z",
+  "generatedAt": "2026-12-24T06:12:39.496Z",
+  "lastSuccessfulIngest": "2026-12-24T06:12:39.496Z",
   "totalBugs": 5324,
   "totalFetched": 9862,
   "excludedCount": 2201,
@@ -12,7 +12,7 @@
     "Calendar": 116
   },
   "componentCounts": {
-    "Core::Disability Access APIs": 10432,
+    "Core::Disability Access APIs": 10434,
     "Firefox::Disability Access": 1170
   },
   "restrictedCount": 14,

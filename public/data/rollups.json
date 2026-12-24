@@ -12398,7 +12398,7 @@
     {
       "period": "2026-12",
       "filed": 15,
-      "fixed": 32,
+      "fixed": 33,
       "webaimFiled": 0,
       "bySeverity": {
         "S1": {
@@ -12415,7 +12415,7 @@
         },
         "S4": {
           "filed": 1,
-          "fixed": 1
+          "fixed": 2
         },
         "unknown": {
           "filed": 3,
@@ -12423,7 +12423,7 @@
         }
       },
       "buckets": {
-        "fixed": 32,
+        "fixed": 33,
         "wontfix": 3,
         "incomplete": 0,
         "duplicate": 1,
@@ -13510,7 +13510,7 @@
     {
       "period": "2026",
       "filed": 798,
-      "fixed": 432,
+      "fixed": 433,
       "webaimFiled": 26,
       "bySeverity": {
         "S1": {
@@ -13527,7 +13527,7 @@
         },
         "S4": {
           "filed": 57,
-          "fixed": 27
+          "fixed": 28
         },
         "unknown": {
           "filed": 267,
@@ -13535,7 +13535,7 @@
         }
       },
       "buckets": {
-        "fixed": 432,
+        "fixed": 433,
         "wontfix": 32,
         "incomplete": 2,
         "duplicate": 74,
@@ -24689,7 +24689,7 @@
         },
         {
           "period": "2026-12",
-          "filed": 46,
+          "filed": 48,
           "fixed": 34,
           "webaimFiled": 0,
           "bySeverity": {
@@ -24702,11 +24702,11 @@
               "fixed": 2
             },
             "S3": {
-              "filed": 17,
+              "filed": 18,
               "fixed": 15
             },
             "S4": {
-              "filed": 11,
+              "filed": 12,
               "fixed": 5
             },
             "unknown": {
@@ -25690,7 +25690,7 @@
         },
         {
           "period": "2026",
-          "filed": 554,
+          "filed": 556,
           "fixed": 384,
           "webaimFiled": 0,
           "bySeverity": {
@@ -25703,11 +25703,11 @@
               "fixed": 73
             },
             "S3": {
-              "filed": 180,
+              "filed": 181,
               "fixed": 121
             },
             "S4": {
-              "filed": 87,
+              "filed": 88,
               "fixed": 43
             },
             "unknown": {
@@ -25726,7 +25726,7 @@
           }
         }
       ],
-      "total": 10432
+      "total": 10434
     },
     {
       "key": "firefox-disability-access",
