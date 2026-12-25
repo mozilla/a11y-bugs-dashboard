@@ -12397,7 +12397,7 @@
     },
     {
       "period": "2026-12",
-      "filed": 15,
+      "filed": 16,
       "fixed": 33,
       "webaimFiled": 0,
       "bySeverity": {
@@ -12418,7 +12418,7 @@
           "fixed": 2
         },
         "unknown": {
-          "filed": 3,
+          "filed": 4,
           "fixed": 11
         }
       },
@@ -13509,7 +13509,7 @@
     },
     {
       "period": "2026",
-      "filed": 798,
+      "filed": 799,
       "fixed": 433,
       "webaimFiled": 26,
       "bySeverity": {
@@ -13530,7 +13530,7 @@
           "fixed": 28
         },
         "unknown": {
-          "filed": 267,
+          "filed": 268,
           "fixed": 143
         }
       },
@@ -24689,7 +24689,7 @@
         },
         {
           "period": "2026-12",
-          "filed": 48,
+          "filed": 50,
           "fixed": 34,
           "webaimFiled": 0,
           "bySeverity": {
@@ -24710,7 +24710,7 @@
               "fixed": 5
             },
             "unknown": {
-              "filed": 18,
+              "filed": 20,
               "fixed": 12
             }
           },
@@ -25690,7 +25690,7 @@
         },
         {
           "period": "2026",
-          "filed": 556,
+          "filed": 558,
           "fixed": 384,
           "webaimFiled": 0,
           "bySeverity": {
@@ -25711,7 +25711,7 @@
               "fixed": 43
             },
             "unknown": {
-              "filed": 200,
+              "filed": 202,
               "fixed": 147
             }
           },
@@ -25726,7 +25726,7 @@
           }
         }
       ],
-      "total": 10434
+      "total": 10436
     },
     {
       "key": "firefox-disability-access",
