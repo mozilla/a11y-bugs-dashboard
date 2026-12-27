@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-26T06:11:12.263Z",
-  "lastSuccessfulIngest": "2026-12-26T06:11:12.263Z",
+  "generatedAt": "2026-12-27T06:11:41.987Z",
+  "lastSuccessfulIngest": "2026-12-27T06:11:41.987Z",
   "totalBugs": 5325,
   "totalFetched": 9863,
   "excludedCount": 2201,
@@ -22,13 +22,13 @@
     "normal": 1629,
     "major": 260,
     "S3": 1721,
-    "--": 676,
+    "--": 675,
     "minor": 102,
     "S4": 319,
     "critical": 59,
     "trivial": 20,
     "N/A": 72,
-    "S2": 453
+    "S2": 454
   },
   "caveats": [
     "Bugs missing the `access` keyword are not counted.",
