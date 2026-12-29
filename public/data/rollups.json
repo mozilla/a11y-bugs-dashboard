@@ -12398,7 +12398,7 @@
     {
       "period": "2026-12",
       "filed": 16,
-      "fixed": 33,
+      "fixed": 34,
       "webaimFiled": 0,
       "bySeverity": {
         "S1": {
@@ -12411,7 +12411,7 @@
         },
         "S3": {
           "filed": 8,
-          "fixed": 14
+          "fixed": 15
         },
         "S4": {
           "filed": 1,
@@ -12423,7 +12423,7 @@
         }
       },
       "buckets": {
-        "fixed": 33,
+        "fixed": 34,
         "wontfix": 3,
         "incomplete": 0,
         "duplicate": 1,
@@ -13510,7 +13510,7 @@
     {
       "period": "2026",
       "filed": 799,
-      "fixed": 433,
+      "fixed": 434,
       "webaimFiled": 26,
       "bySeverity": {
         "S1": {
@@ -13523,7 +13523,7 @@
         },
         "S3": {
           "filed": 348,
-          "fixed": 177
+          "fixed": 178
         },
         "S4": {
           "filed": 57,
@@ -13535,7 +13535,7 @@
         }
       },
       "buckets": {
-        "fixed": 433,
+        "fixed": 434,
         "wontfix": 32,
         "incomplete": 2,
         "duplicate": 74,
@@ -24689,8 +24689,8 @@
         },
         {
           "period": "2026-12",
-          "filed": 50,
-          "fixed": 34,
+          "filed": 51,
+          "fixed": 35,
           "webaimFiled": 0,
           "bySeverity": {
             "S1": {
@@ -24702,7 +24702,7 @@
               "fixed": 2
             },
             "S3": {
-              "filed": 18,
+              "filed": 19,
               "fixed": 15
             },
             "S4": {
@@ -24711,13 +24711,13 @@
             },
             "unknown": {
               "filed": 20,
-              "fixed": 12
+              "fixed": 13
             }
           },
           "buckets": {
-            "fixed": 34,
+            "fixed": 35,
             "wontfix": 0,
-            "incomplete": 3,
+            "incomplete": 4,
             "duplicate": 5,
             "invalid": 4,
             "other_closed": 0,
@@ -25690,8 +25690,8 @@
         },
         {
           "period": "2026",
-          "filed": 558,
-          "fixed": 384,
+          "filed": 559,
+          "fixed": 385,
           "webaimFiled": 0,
           "bySeverity": {
             "S1": {
@@ -25703,7 +25703,7 @@
               "fixed": 73
             },
             "S3": {
-              "filed": 181,
+              "filed": 182,
               "fixed": 121
             },
             "S4": {
@@ -25712,13 +25712,13 @@
             },
             "unknown": {
               "filed": 202,
-              "fixed": 147
+              "fixed": 148
             }
           },
           "buckets": {
-            "fixed": 384,
+            "fixed": 385,
             "wontfix": 18,
-            "incomplete": 47,
+            "incomplete": 48,
             "duplicate": 42,
             "invalid": 47,
             "other_closed": 0,
@@ -25726,7 +25726,7 @@
           }
         }
       ],
-      "total": 10436
+      "total": 10437
     },
     {
       "key": "firefox-disability-access",
